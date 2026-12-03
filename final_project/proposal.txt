@@ -10,15 +10,31 @@ CSE 111 Proposal for a Student Chosen Program
     knowledge.)
 
 1. What is the title of your program?
+    Personal Budget and Expense Tracker
 
 2. What real-world problem will your program address or help to solve?
+    Many people track their daily expenses in scattered notes or mental 
+    estimates and only realize at the end of the month that they spent 
+    more than planned in certain categories. This program will help users 
+    log income and expenses into a CSV file, compute totals by category 
+    and net balance, check whether spending in a category exceeds a monthly
+    budget limit, and generate a clear summary report. Unlike earlier course
+    assignments, this project combines persistent file storage, category-level 
+    aggregation, budget threshold alerts, and modular unit tests.
 
 3. What will you learn from developing this program?
+    I will learn how to structure a larger Python program into clean, 
+    single-purpose functions that separate data processing and calculations 
+    from user input and output. I will also practice reading and writing 
+    structured CSV data safely, handling invalid inputs or missing files, 
+    and writing automated unit tests with pytest.
 
 4. What Python modules will your program use?
 
     (Some examples are: csv, datetime, functools, matplotlib, math,
     pandas, pytest, random, requests, and tkinter.)
+
+    I will use the next module in my program: csv, datetime, math, pytest, pandas, tkinter(UI) 
 
 5. List the names of functions you will need?
 
@@ -33,5 +49,16 @@ CSE 111 Proposal for a Student Chosen Program
     a result. Therefore, you should write most of your program functions
     to have parameters and return a result.)
 
-6. List the names of the test functions you will write.
+    main
+    load_transactions
+    append_transaction
+    calculate_category_totals
+    calculate_net_balance
+    check_budget_alerts
+    format_summary_report
+    get_valid_transaction_input
 
+6. List the names of the test functions you will write.
+    test_calculate_category_totals
+    test_calculate_net_balance
+    test_check_budget_alerts

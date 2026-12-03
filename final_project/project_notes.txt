@@ -1,0 +1,9 @@
+Gestor y analizador de gastos o presupuesto personal con exportación
+Un programa en consola o con tkinter que registre ingresos/gastos en un archivo CSV o JSON, 
+calcule totales por categoría, detecte gastos por encima de un límite mensual y genere un resumen.
+
+Módulos: csv, json, datetime, pytest (y opcionalmente matplotlib o tkinter).
+
+Funciones sugeridas: load_transactions, calculate_category_totals, check_budget_alerts, calculate_net_balance, format_summary_report, main.
+
+Funciones de prueba (pytest): test_calculate_category_totals, test_check_budget_alerts, test_calculate_net_balance.
